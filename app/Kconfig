@@ -1,0 +1,90 @@
+menuconfig LED_SUBSYSTEM
+
+    bool "LED Subsystem"
+    default y
+    help
+        Enable the LED subsystem for controlling LEDs.
+
+    if  LED_SUBSYSTEM
+
+        choice 
+            prompt "LED blink speed (ms)"
+            default BLINK_SPEED_1000MS
+
+        config BLINK_SPEED_250MS
+            bool "Fast (250 ms)"
+            help
+                Set the LED blink speed to 250 milliseconds.
+        config BLINK_SPEED_500MS
+            bool "Normal (500 ms)"
+            help
+                Set the LED blink speed to 500 milliseconds.
+        config BLINK_SPEED_1000MS
+            bool "Medium (1000 ms)"
+            help
+                Set the LED blink speed to 1000 milliseconds.
+        config BLINK_SPEED_2000MS
+            bool "Slow (2000 ms)"
+            help
+                Set the LED blink speed to 2000 milliseconds.
+        endchoice
+    
+        config LED_BLINK_SLEEP_TIME_MS
+            int
+            default 250 if BLINK_SPEED_250MS
+            default 500 if BLINK_SPEED_500MS
+            default 1000 if BLINK_SPEED_1000MS
+            default 2000 if BLINK_SPEED_2000MS
+            default 1000
+            range 100 5000
+
+            help
+                This option sets the sleep time in milliseconds for the LED blinking loop
+
+        menuconfig Advanced_LED_Settings
+
+            bool "Advanced LED Settings"
+            default n
+            help
+                Advanced settings for the LED subsystem
+
+            if Advanced_LED_Settings
+
+                config LED_BRIGHTNESS
+                    int "LED brightness (0-100)"
+                        default 100
+                        range 0 100
+                        help
+                            Set the brightness level of the LED (0-100)
+
+                config LED_FADE_DURATION
+                    int "LED fade duration (ms)"
+                    default 500
+                    range 0 5000
+                    help
+                        Set the duration for LED fade in/out effects in milliseconds
+                
+
+                menu "Expert Settings"
+                    visible if Advanced_LED_Settings
+
+                    config LED_DEBUG
+                        bool "Enable LED Debugging"
+                        default n
+                        help
+                        Enable debugging messages for the LED subsystem
+                    config custom_blink_pattern
+                        bool "Custom Blink Pattern"
+                        default n
+                        help
+                            Enable a custom blink pattern for the LED subsystem
+                endmenu # Expert Settings
+            
+        endif # Advanced_LED_Settings
+
+
+endif # LED_SUBSYSTEM
+
+
+
+source "Kconfig.zephyr"

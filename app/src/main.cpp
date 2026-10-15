@@ -2,7 +2,7 @@
 #include <zephyr/kernel.h>
 #include <zephyr/logging/log.h>
 
-#define SLEEP_TIME_MS 1000
+// #define SLEEP_TIME_MS 1000
 
 /* The devicetree node identifier for the "led0" alias. */
 #define LED_NODE DT_ALIAS(led0)
@@ -21,11 +21,11 @@ int main(void)
 
     while (1) {
         if (gpio_pin_toggle_dt(&led) < 0) return 0;
-        
+
 
         led_state = !led_state;
         LOG_INF("LED state: %s", led_state ? "ON" : "OFF");
-        k_msleep(SLEEP_TIME_MS);
+        k_msleep(CONFIG_LED_BLINK_SLEEP_TIME_MS);
     }
     return 0;
 }
