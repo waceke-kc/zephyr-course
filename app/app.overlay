@@ -1,0 +1,6 @@
+/ {
+    aliases {        
+        app-led = &green_led_3; 
+    };
+
+};

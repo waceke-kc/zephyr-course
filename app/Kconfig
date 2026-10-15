@@ -85,6 +85,12 @@ menuconfig LED_SUBSYSTEM
 
 endif # LED_SUBSYSTEM
 
+config APP_HEARTBEAT_PERIOD_MS
+    int "App Heartbeat Period (ms)"
+    default 500
+    range 100 2000
+    help
+        "Sets the heartbeat period in ms of the app"
 
 
 source "Kconfig.zephyr"
