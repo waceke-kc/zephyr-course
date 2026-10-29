@@ -1,0 +1,6 @@
+board:
+  name: board_copy
+  full_name: Nucleo F303K8
+  vendor: waceke
+  socs:
+    - name: stm32f303x8
