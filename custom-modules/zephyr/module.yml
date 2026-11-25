@@ -1,0 +1,6 @@
+name: custom_drivers
+build:
+  cmake: .
+  kconfig: drivers/custom_blink_led/Kconfig
+  settings:
+    dts_root: .

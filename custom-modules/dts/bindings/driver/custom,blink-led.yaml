@@ -1,0 +1,7 @@
+description: Custom blink LED sensor
+compatible: "custom,blink-led"
+include: base.yaml
+properties:
+  gpios:
+    type: phandle-array
+    required: true

@@ -1,0 +1,6 @@
+board:
+    name: board_scratch
+    full_name: Board from board_scratch
+    vendor: waceke
+    socs:
+      - name: stm32f303x8

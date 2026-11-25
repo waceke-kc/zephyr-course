@@ -1,6 +1,12 @@
 / {
-    aliases {        
-        app-led = &green_led_3; 
+  
+
+    blink_led: blink_led {
+        compatible = "custom,blink-led";
+        gpios = <&gpiob 3 GPIO_ACTIVE_LOW>;   /* adjust to your board */
+        status = "okay";
     };
+
+    
 
 };

@@ -1,0 +1,4 @@
+config BLINK_LED
+  bool "Custom Blink LED Driver"
+  default y
+  select GPIO
