@@ -28,7 +28,7 @@ static void cmd_sensor_fetch(const struct shell *sh, size_t argc, char **argv)
     struct sensor_value value;
     int ret = sensor_sample_fetch(dev);
     if (ret < 0) {
-        shell_print(sh, "Failed to fetch sensor sample");
+        shell_error(sh, "Failed to fetch sensor sample");
         return;
     }
 }
@@ -38,7 +38,7 @@ static int cmd_sensor_read(const struct shell *sh, size_t argc, char **argv)
     struct sensor_value value;
     int ret = sensor_channel_get(dev, SENSOR_CHAN_ALL, &value);
     if (ret < 0) {
-        shell_print(sh, "Failed to get sensor channel value");
+        shell_error(sh, "Failed to get sensor channel value");
         return ret;
     }
 
@@ -47,6 +47,7 @@ static int cmd_sensor_read(const struct shell *sh, size_t argc, char **argv)
     return 0;
 }
 //set delay for the blink led from the shell and use blink_led_set_delay to set the delay
+// use shell cmd arg to 
 static void cmd_set_delay(const struct shell *sh, size_t argc, char **argv)
 {
     if (argc < 2) {
@@ -57,7 +58,7 @@ static void cmd_set_delay(const struct shell *sh, size_t argc, char **argv)
     uint32_t delay_ms = strtoul(argv[1], NULL, 10);
     int ret = blink_led_set_delay(dev, delay_ms);
     if (ret < 0) {
-        shell_print(sh, "Failed to set blink delay");
+        shell_error(sh, "Failed to set blink delay");
         return;
     }
 
@@ -67,7 +68,8 @@ SHELL_STATIC_SUBCMD_SET_CREATE(sub_sensor,
     SHELL_CMD(info, NULL, "Get sensor info", cmd_sensor_info),
     SHELL_CMD(fetch, NULL, "Fetch sensor sample", cmd_sensor_fetch),
     SHELL_CMD(read, NULL, "Read sensor value", cmd_sensor_read),
-    SHELL_CMD(set_delay, NULL, "Set blink delay in ms", cmd_set_delay),
+    SHELL_CMD_ARG(set_delay, NULL, "Set blink delay in ms", cmd_set_delay, 2, 0),
+    // SHELL_CMD(set_delay, NULL, "Set blink delay in ms", cmd_set_delay),
     SHELL_SUBCMD_SET_END
 );
 
