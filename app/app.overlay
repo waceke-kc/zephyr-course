@@ -8,5 +8,9 @@
     };
 
     
+    chosen {
+        zephyr,shell-uart = &usart2;
+    };
+    
 
 };

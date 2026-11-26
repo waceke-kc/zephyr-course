@@ -17,32 +17,20 @@
 LOG_MODULE_REGISTER(blink_led, LOG_LEVEL_INF);
 
 
-/*----------------------------------------------------------
- * 1. Static configuration
- *
- * Hardware configuration obtained from devicetree.
- * This structure does not change at runtime.
- *----------------------------------------------------------*/
+
 
 struct blink_led_config {
     struct gpio_dt_spec gpio;
 };
 
 
-/*----------------------------------------------------------
- * 2. Dynamic data
- *
- * Runtime parameters that can be changed by the application.
- *----------------------------------------------------------*/
 
 struct blink_led_data {
     uint32_t blink_delay_ms;
 };
 
 
-/*----------------------------------------------------------
- * 3. Initialization function
- *----------------------------------------------------------*/
+
 
 static int blink_led_init(const struct device *dev)
 {
@@ -69,8 +57,7 @@ static int blink_led_init(const struct device *dev)
 }
 
 
-/*----------------------------------------------------------
- * 4. sensor_sample_fetch()
+/*----------------------------------------------
  *
  * Turns the LED ON and keeps it on for the configured delay.
  *----------------------------------------------------------*/
@@ -101,8 +88,7 @@ static int blink_led_sample_fetch(
 
 
 /*----------------------------------------------------------
- * 5. sensor_channel_get()
- *
+
  * Turns the LED OFF.
  *----------------------------------------------------------*/
 
@@ -125,17 +111,12 @@ static int blink_led_channel_get(
     }
 
     val->val1 = 0;
-    val->val2 = 0;
-
-    LOG_INF("LED OFF");
-
     return 0;
 }
 
 
 /*----------------------------------------------------------
- * 6. Custom API implementation
- *
+
  * Changes the blink delay in the dynamic data structure.
  *----------------------------------------------------------*/
 
@@ -158,12 +139,6 @@ static int blink_led_set_delay_impl(
     return 0;
 }
 
-
-/*----------------------------------------------------------
- * 7. Custom driver API structure
- *
- * The sensor API must be the first member.
- *----------------------------------------------------------*/
 
 struct blink_led_driver_api {
     struct sensor_driver_api sensor_api;

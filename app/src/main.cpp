@@ -3,6 +3,7 @@
 #include <zephyr/drivers/sensor.h>
 #include <zephyr/logging/log.h>
 
+#include <zephyr/shell/shell.h>    
 
 #include "blink_led.h"
 
@@ -12,6 +13,48 @@ const struct device *dev = DEVICE_DT_GET(DT_NODELABEL(blink_led));
 
 
 LOG_MODULE_REGISTER(main, LOG_LEVEL_INF);
+
+static void cmd_sensor_info(const struct shell *sh, size_t argc, char **argv)
+{
+    //print device name and ready state
+    shell_print(sh, "Info: %s", dev->name);
+    shell_print(sh, "Ready: %s", device_is_ready(dev) ? "Yes" : "No");
+    return;
+}
+//calls sensor sample fetch
+
+static void cmd_sensor_fetch(const struct shell *sh, size_t argc, char **argv)
+{
+    struct sensor_value value;
+    int ret = sensor_sample_fetch(dev);
+    if (ret < 0) {
+        shell_print(sh, "Failed to fetch sensor sample");
+        return;
+    }
+}
+//calls sensor channel get and prints the value to the shell
+static int cmd_sensor_read(const struct shell *sh, size_t argc, char **argv)
+{
+    struct sensor_value value;
+    int ret = sensor_channel_get(dev, SENSOR_CHAN_ALL, &value);
+    if (ret < 0) {
+        shell_print(sh, "Failed to get sensor channel value");
+        return ret;
+    }
+
+    shell_print(sh, "Sensor value: %d.%06d", value.val1);
+
+    return 0;
+}
+
+SHELL_STATIC_SUBCMD_SET_CREATE(sub_sensor,
+    SHELL_CMD(info, NULL, "Get sensor info", cmd_sensor_info),
+    SHELL_CMD(fetch, NULL, "Fetch sensor sample", cmd_sensor_fetch),
+    SHELL_CMD(read, NULL, "Read sensor value", cmd_sensor_read),
+    SHELL_SUBCMD_SET_END
+);
+
+SHELL_CMD_REGISTER(sensor, &sub_sensor, "Sensor commands", NULL);
 
 int main(void)
 {
