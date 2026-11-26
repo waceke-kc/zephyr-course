@@ -89,7 +89,7 @@ static int blink_led_sample_fetch(
 
 /*----------------------------------------------------------
 
- * Turns the LED OFF.
+ * Turns the LED OFF and keeps it off for the configured delay.
  *----------------------------------------------------------*/
 
 static int blink_led_channel_get(
@@ -98,6 +98,7 @@ static int blink_led_channel_get(
     struct sensor_value *val)
 {
     const struct blink_led_config *config = dev->config;
+    const struct blink_led_data *data = dev->data;
 
     if (chan != SENSOR_CHAN_ALL) {
         return -ENOTSUP;
@@ -105,10 +106,12 @@ static int blink_led_channel_get(
 
     int ret = gpio_pin_set_dt(&config->gpio, 0);
 
+    
     if (ret < 0) {
         LOG_ERR("Failed to turn LED OFF");
         return ret;
     }
+    k_msleep(data->blink_delay_ms);
 
     val->val1 = 0;
     return 0;
