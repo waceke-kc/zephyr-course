@@ -1,0 +1,4 @@
+"cmsis_6":"/home/waceke-kc/Code/C/zephyr-course-workspace/deps/modules/hal/cmsis_6":"${ZEPHYR_CMSIS_6_CMAKE_DIR}"
+"hal_nordic":"/home/waceke-kc/Code/C/zephyr-course-workspace/deps/modules/hal/nordic":"${ZEPHYR_HAL_NORDIC_CMAKE_DIR}"
+"hal_nxp":"/home/waceke-kc/Code/C/zephyr-course-workspace/deps/modules/hal/nxp":"${ZEPHYR_HAL_NXP_CMAKE_DIR}"
+"hal_stm32":"/home/waceke-kc/Code/C/zephyr-course-workspace/deps/modules/hal/stm32":"/home/waceke-kc/Code/C/zephyr-course-workspace/deps/modules/hal/stm32"

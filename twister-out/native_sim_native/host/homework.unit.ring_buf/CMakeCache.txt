@@ -345,6 +345,9 @@ NSI_DIR:PATH=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/
 //Path to a program.
 OPENOCD:FILEPATH=OPENOCD-NOTFOUND
 
+//No help, variable specified on the command line.
+OVERLAY_CONFIG:UNINITIALIZED=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/twister/testsuite_extra.conf
+
 //Path to a program.
 PAHOLE:FILEPATH=PAHOLE-NOTFOUND
 
@@ -364,7 +367,7 @@ SOC_FULL_DIR:PATH=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc
 TC_NAME:UNINITIALIZED=homework.unit.ring_buf
 
 //No help, variable specified on the command line.
-TC_RUNID:UNINITIALIZED=b50efd54a71809cc4bcaddececf916bd
+TC_RUNID:UNINITIALIZED=24055ded14bcc8c8058a84938f660186
 
 //True if toolchain supports newlib
 TOOLCHAIN_HAS_NEWLIB:BOOL=OFF

@@ -31,9 +31,12 @@ cmake:
      - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/arc'
      - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts'
   kconfig:
+    extra-user-files:
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/twister/testsuite_extra.conf'
     files:
      - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
      - '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/twister/testsuite_extra.conf'
      - '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
     user-files:
      - '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
