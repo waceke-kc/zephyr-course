@@ -1,0 +1,2 @@
+# Load Zephyr board defconfig descriptions.
+osource "/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/Kconfig.defconfig"

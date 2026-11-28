@@ -1,0 +1,46 @@
+cmake:
+  application:
+    configuration-dir: '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf'
+    source-dir: '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf'
+  board:
+    name: 'native_sim'
+    path:
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim'
+    qualifiers: 'native'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/bindings'
+    files:
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts'
+    include-dirs:
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/modules/hal/nxp/dts'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/modules/hal/stm32/dts'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include/zephyr'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/common'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/vendor'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/rx'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/x86'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/xtensa'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/sparc'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/riscv'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/posix'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/arm64'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/arm'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts/arc'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/dts'
+  kconfig:
+    files:
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+    user-files:
+     - '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+  toolchain:
+    name: 'host'
+    path: ''
+  zephyr:
+    version: '4.2.0'
+    zephyr-base: '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr'
+version: '0.1.0'

@@ -1,0 +1,50 @@
+2026-11-28 14:08:43,428 - twister - INFO - Using Ninja..
+2026-11-28 14:08:43,588 - twister - INFO - Zephyr version: v4.2.0
+2026-11-28 14:08:43,592 - twister - DEBUG - Running cmake script /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/cmake/verify-toolchain.cmake
+2026-11-28 14:08:43,592 - twister - DEBUG - Calling cmake: /usr/bin/cmake -DFORMAT=json -P /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/cmake/verify-toolchain.cmake
+2026-11-28 14:08:44,022 - twister - DEBUG - Finished running /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/cmake/verify-toolchain.cmake
+2026-11-28 14:08:44,022 - twister - INFO - Using 'zephyr' toolchain.
+2026-11-28 14:08:47,376 - twister - DEBUG - Reading testsuite configuration files under /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf...
+2026-11-28 14:08:47,376 - twister - DEBUG - Found possible testsuite in /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+2026-11-28 14:08:47,382 - twister - DEBUG - No duplicates found.
+2026-11-28 14:08:47,383 - twister - DEBUG - platform filter: ['native_sim']
+2026-11-28 14:08:47,383 - twister - DEBUG -   vendor filter: []
+2026-11-28 14:08:47,383 - twister - DEBUG -     arch_filter: None
+2026-11-28 14:08:47,384 - twister - DEBUG -      tag_filter: None
+2026-11-28 14:08:47,384 - twister - DEBUG -     exclude_tag: None
+2026-11-28 14:08:47,384 - twister - DEBUG - Checking platform filter: ['native_sim']
+2026-11-28 14:08:47,384 - twister - INFO - Building initial testsuite list...
+2026-11-28 14:08:47,385 - twister - INFO - Writing JSON report /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/testplan.json
+2026-11-28 14:08:47,415 - twister - INFO - JOBS: 8
+2026-11-28 14:08:47,415 - twister - INFO - Adding tasks to the queue...
+2026-11-28 14:08:47,416 - twister - DEBUG - adding native_sim/native/host/homework.unit.ring_buf
+2026-11-28 14:08:47,419 - twister - INFO - Added initial list of jobs to queue
+2026-11-28 14:08:47,434 - twister - DEBUG - Running cmake on /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf for native_sim/native
+2026-11-28 14:08:47,436 - twister - DEBUG - Calling cmake: /usr/bin/cmake -B/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -DTC_NAME=homework.unit.ring_buf -DCONFIG_COMPILER_WARNINGS_AS_ERRORS=y -DEXTRA_GEN_EDT_ARGS=--edtlib-Werror -GNinja -DPython3_EXECUTABLE=/home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 -DZEPHYR_TOOLCHAIN_VARIANT=host -S/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf -DBOARD=native_sim/native
+2026-11-28 14:08:47,464 - twister - DEBUG - Launched 8 jobs
+2026-11-28 14:08:56,414 - twister - DEBUG - Finished running cmake /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf for native_sim/native in 8.97 seconds
+2026-11-28 14:08:56,418 - twister - DEBUG - build test: native_sim/native/host/homework.unit.ring_buf
+2026-11-28 14:08:56,418 - twister - DEBUG - Building /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf for native_sim/native
+2026-11-28 14:08:56,419 - twister - DEBUG - Running /usr/bin/cmake --build /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+2026-11-28 14:08:59,431 - twister - ERROR - native_sim/native         homework.unit.ring_buf                             [31mERROR[39m: Build failure
+2026-11-28 14:08:59,432 - twister - ERROR - see: [33m/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/build.log[39m
+2026-11-28 14:08:59,441 - twister - INFO - 1 test scenarios (1 configurations) selected, 0 configurations filtered (0 by static filter, 0 at runtime).
+2026-11-28 14:08:59,442 - twister - INFO - [32m0 of 1[39m executed test configurations passed (0.00%), 0 built (not run), 0 failed, [31m1[39m errored, with no warnings in 16.01 seconds.
+2026-11-28 14:08:59,442 - twister - INFO - 0 of 8 executed test cases passed (0.00%), 8 blocked on 1 out of total 1115 platforms (0.09%).
+2026-11-28 14:08:59,442 - twister - INFO - [32m0[39m test configurations executed on platforms, [36m1[39m test configurations were only built.
+2026-11-28 14:08:59,443 - twister - INFO - Saving reports...
+2026-11-28 14:08:59,443 - twister - INFO - Writing JSON report /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/twister.json
+2026-11-28 14:08:59,450 - twister - INFO - Writing xunit report /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/twister.xml...
+2026-11-28 14:08:59,453 - twister - INFO - Writing xunit report /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/twister_report.xml...
+2026-11-28 14:08:59,457 - twister - INFO - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+2026-11-28 14:08:59,457 - twister - INFO - The following issues were found (showing the top 10 items):
+2026-11-28 14:08:59,457 - twister - INFO - 1) homework.unit.ring_buf on native_sim/native error (Build failure - error: value undeclared (first use in this function))
+2026-11-28 14:08:59,457 - twister - INFO - 
+2026-11-28 14:08:59,457 - twister - INFO - To rerun the tests, call twister using the following commandline:
+2026-11-28 14:08:59,458 - twister - INFO - west twister -p <PLATFORM> -s <TEST ID>, for example:
+2026-11-28 14:08:59,458 - twister - INFO - 
+2026-11-28 14:08:59,458 - twister - INFO - west twister -p native_sim/native -s homework.unit.ring_buf
+2026-11-28 14:08:59,458 - twister - INFO - or with west:
+2026-11-28 14:08:59,458 - twister - INFO - west build -p -b native_sim/native tests/ring_buf -T homework.unit.ring_buf
+2026-11-28 14:08:59,458 - twister - INFO - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+2026-11-28 14:08:59,458 - twister - INFO - Run completed

@@ -1,0 +1,873 @@
+<testsuites>
+	<testsuite name="homework.unit.ring_buf" time="0.0" timestamp="2026-11-28T14:08:47.385215" tests="8" failures="8" errors="0" skipped="0">
+		<properties>
+			<property name="version" value="v4.2.0" />
+			<property name="platform" value="native_sim/native" />
+			<property name="architecture" value="posix" />
+		</properties>
+		<testcase classname="homework.unit.ring_buf" name="homework.unit.ring_buf.ring_buf_init.reinit_clears_state" time="0.00">
+			<failure type="failure" message="Build failure">Loading Zephyr default modules (Zephyr base).
+-- Application: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+-- CMake version: 3.28.3
+-- Found Python3: /home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.10") found components: Interpreter 
+-- Cache files will be written to: /home/waceke-kc/.cache/zephyr
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/zephyr.dts
+-- Generated pickled edt: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/Kconfig
+Loaded configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/.config'
+Kconfig header saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.42") 
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+CMake Warning at /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/random/CMakeLists.txt:12 (message):
+  
+
+      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are
+      not truly random generators. This capability is not secure and it is
+      provided for testing purposes only. Use it carefully.
+
+
+-- Found gen_kobject_list: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (8.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    TC_NAME
+
+
+-- Build files have been written to: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+[1/104] Preparing syscall dependency handling
+
+[2/104] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr), build: v4.2.0
+[3/104] Generating misc/generated/syscalls_subdirs.trigger
+[4/104] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/104] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/104] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/104] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/104] Generating include/generated/zephyr/driver-validation.h
+[9/104] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[10/104] Generating include/generated/zephyr/offsets.h
+[11/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[12/104] Building C object CMakeFiles/app.dir/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/app/modules/ring_buf/src/ring_buf.c.obj
+[13/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[14/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[15/104] Building C object CMakeFiles/app.dir/src/test_ring_buf.c.obj
+FAILED: CMakeFiles/app.dir/src/test_ring_buf.c.obj 
+ccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -D__ZEPHYR__=1 -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/../../app/modules/ring_buf/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc/native/inf_clock -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/common/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/native/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/coverage -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c11 -MD -MT CMakeFiles/app.dir/src/test_ring_buf.c.obj -MF CMakeFiles/app.dir/src/test_ring_buf.c.obj.d -o CMakeFiles/app.dir/src/test_ring_buf.c.obj -c /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c
+In file included from /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest.h:42,
+                 from /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:12:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c: In function ring_buf_push_pop_test_fifo_order:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: error: value undeclared (first use in this function)
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: note: each undeclared identifier is reported only once for each function it appears in
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+[16/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[17/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[18/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[19/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[20/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[22/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[23/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[24/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+ninja: build stopped: subcommand failed.
+</failure>
+		</testcase>
+		<testcase classname="homework.unit.ring_buf" name="homework.unit.ring_buf.ring_buf_boundaries.is_full_after_fill" time="0.00">
+			<failure type="failure" message="Build failure">Loading Zephyr default modules (Zephyr base).
+-- Application: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+-- CMake version: 3.28.3
+-- Found Python3: /home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.10") found components: Interpreter 
+-- Cache files will be written to: /home/waceke-kc/.cache/zephyr
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/zephyr.dts
+-- Generated pickled edt: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/Kconfig
+Loaded configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/.config'
+Kconfig header saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.42") 
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+CMake Warning at /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/random/CMakeLists.txt:12 (message):
+  
+
+      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are
+      not truly random generators. This capability is not secure and it is
+      provided for testing purposes only. Use it carefully.
+
+
+-- Found gen_kobject_list: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (8.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    TC_NAME
+
+
+-- Build files have been written to: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+[1/104] Preparing syscall dependency handling
+
+[2/104] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr), build: v4.2.0
+[3/104] Generating misc/generated/syscalls_subdirs.trigger
+[4/104] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/104] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/104] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/104] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/104] Generating include/generated/zephyr/driver-validation.h
+[9/104] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[10/104] Generating include/generated/zephyr/offsets.h
+[11/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[12/104] Building C object CMakeFiles/app.dir/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/app/modules/ring_buf/src/ring_buf.c.obj
+[13/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[14/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[15/104] Building C object CMakeFiles/app.dir/src/test_ring_buf.c.obj
+FAILED: CMakeFiles/app.dir/src/test_ring_buf.c.obj 
+ccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -D__ZEPHYR__=1 -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/../../app/modules/ring_buf/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc/native/inf_clock -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/common/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/native/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/coverage -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c11 -MD -MT CMakeFiles/app.dir/src/test_ring_buf.c.obj -MF CMakeFiles/app.dir/src/test_ring_buf.c.obj.d -o CMakeFiles/app.dir/src/test_ring_buf.c.obj -c /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c
+In file included from /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest.h:42,
+                 from /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:12:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c: In function ring_buf_push_pop_test_fifo_order:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: error: value undeclared (first use in this function)
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: note: each undeclared identifier is reported only once for each function it appears in
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+[16/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[17/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[18/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[19/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[20/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[22/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[23/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[24/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+ninja: build stopped: subcommand failed.
+</failure>
+		</testcase>
+		<testcase classname="homework.unit.ring_buf" name="homework.unit.ring_buf.ring_buf_push_pop.single_push_pop" time="0.00">
+			<failure type="failure" message="Build failure">Loading Zephyr default modules (Zephyr base).
+-- Application: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+-- CMake version: 3.28.3
+-- Found Python3: /home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.10") found components: Interpreter 
+-- Cache files will be written to: /home/waceke-kc/.cache/zephyr
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/zephyr.dts
+-- Generated pickled edt: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/Kconfig
+Loaded configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/.config'
+Kconfig header saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.42") 
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+CMake Warning at /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/random/CMakeLists.txt:12 (message):
+  
+
+      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are
+      not truly random generators. This capability is not secure and it is
+      provided for testing purposes only. Use it carefully.
+
+
+-- Found gen_kobject_list: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (8.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    TC_NAME
+
+
+-- Build files have been written to: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+[1/104] Preparing syscall dependency handling
+
+[2/104] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr), build: v4.2.0
+[3/104] Generating misc/generated/syscalls_subdirs.trigger
+[4/104] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/104] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/104] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/104] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/104] Generating include/generated/zephyr/driver-validation.h
+[9/104] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[10/104] Generating include/generated/zephyr/offsets.h
+[11/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[12/104] Building C object CMakeFiles/app.dir/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/app/modules/ring_buf/src/ring_buf.c.obj
+[13/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[14/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[15/104] Building C object CMakeFiles/app.dir/src/test_ring_buf.c.obj
+FAILED: CMakeFiles/app.dir/src/test_ring_buf.c.obj 
+ccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -D__ZEPHYR__=1 -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/../../app/modules/ring_buf/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc/native/inf_clock -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/common/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/native/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/coverage -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c11 -MD -MT CMakeFiles/app.dir/src/test_ring_buf.c.obj -MF CMakeFiles/app.dir/src/test_ring_buf.c.obj.d -o CMakeFiles/app.dir/src/test_ring_buf.c.obj -c /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c
+In file included from /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest.h:42,
+                 from /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:12:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c: In function ring_buf_push_pop_test_fifo_order:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: error: value undeclared (first use in this function)
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: note: each undeclared identifier is reported only once for each function it appears in
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+[16/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[17/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[18/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[19/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[20/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[22/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[23/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[24/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+ninja: build stopped: subcommand failed.
+</failure>
+		</testcase>
+		<testcase classname="homework.unit.ring_buf" name="homework.unit.ring_buf.ring_buf_boundaries.peek_does_not_consume" time="0.00">
+			<failure type="failure" message="Build failure">Loading Zephyr default modules (Zephyr base).
+-- Application: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+-- CMake version: 3.28.3
+-- Found Python3: /home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.10") found components: Interpreter 
+-- Cache files will be written to: /home/waceke-kc/.cache/zephyr
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/zephyr.dts
+-- Generated pickled edt: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/Kconfig
+Loaded configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/.config'
+Kconfig header saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.42") 
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+CMake Warning at /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/random/CMakeLists.txt:12 (message):
+  
+
+      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are
+      not truly random generators. This capability is not secure and it is
+      provided for testing purposes only. Use it carefully.
+
+
+-- Found gen_kobject_list: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (8.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    TC_NAME
+
+
+-- Build files have been written to: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+[1/104] Preparing syscall dependency handling
+
+[2/104] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr), build: v4.2.0
+[3/104] Generating misc/generated/syscalls_subdirs.trigger
+[4/104] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/104] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/104] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/104] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/104] Generating include/generated/zephyr/driver-validation.h
+[9/104] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[10/104] Generating include/generated/zephyr/offsets.h
+[11/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[12/104] Building C object CMakeFiles/app.dir/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/app/modules/ring_buf/src/ring_buf.c.obj
+[13/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[14/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[15/104] Building C object CMakeFiles/app.dir/src/test_ring_buf.c.obj
+FAILED: CMakeFiles/app.dir/src/test_ring_buf.c.obj 
+ccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -D__ZEPHYR__=1 -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/../../app/modules/ring_buf/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc/native/inf_clock -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/common/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/native/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/coverage -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c11 -MD -MT CMakeFiles/app.dir/src/test_ring_buf.c.obj -MF CMakeFiles/app.dir/src/test_ring_buf.c.obj.d -o CMakeFiles/app.dir/src/test_ring_buf.c.obj -c /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c
+In file included from /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest.h:42,
+                 from /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:12:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c: In function ring_buf_push_pop_test_fifo_order:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: error: value undeclared (first use in this function)
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: note: each undeclared identifier is reported only once for each function it appears in
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+[16/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[17/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[18/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[19/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[20/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[22/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[23/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[24/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+ninja: build stopped: subcommand failed.
+</failure>
+		</testcase>
+		<testcase classname="homework.unit.ring_buf" name="homework.unit.ring_buf.ring_buf_push_pop.fifo_order" time="0.00">
+			<failure type="failure" message="Build failure">Loading Zephyr default modules (Zephyr base).
+-- Application: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+-- CMake version: 3.28.3
+-- Found Python3: /home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.10") found components: Interpreter 
+-- Cache files will be written to: /home/waceke-kc/.cache/zephyr
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/zephyr.dts
+-- Generated pickled edt: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/Kconfig
+Loaded configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/.config'
+Kconfig header saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.42") 
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+CMake Warning at /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/random/CMakeLists.txt:12 (message):
+  
+
+      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are
+      not truly random generators. This capability is not secure and it is
+      provided for testing purposes only. Use it carefully.
+
+
+-- Found gen_kobject_list: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (8.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    TC_NAME
+
+
+-- Build files have been written to: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+[1/104] Preparing syscall dependency handling
+
+[2/104] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr), build: v4.2.0
+[3/104] Generating misc/generated/syscalls_subdirs.trigger
+[4/104] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/104] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/104] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/104] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/104] Generating include/generated/zephyr/driver-validation.h
+[9/104] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[10/104] Generating include/generated/zephyr/offsets.h
+[11/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[12/104] Building C object CMakeFiles/app.dir/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/app/modules/ring_buf/src/ring_buf.c.obj
+[13/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[14/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[15/104] Building C object CMakeFiles/app.dir/src/test_ring_buf.c.obj
+FAILED: CMakeFiles/app.dir/src/test_ring_buf.c.obj 
+ccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -D__ZEPHYR__=1 -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/../../app/modules/ring_buf/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc/native/inf_clock -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/common/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/native/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/coverage -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c11 -MD -MT CMakeFiles/app.dir/src/test_ring_buf.c.obj -MF CMakeFiles/app.dir/src/test_ring_buf.c.obj.d -o CMakeFiles/app.dir/src/test_ring_buf.c.obj -c /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c
+In file included from /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest.h:42,
+                 from /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:12:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c: In function ring_buf_push_pop_test_fifo_order:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: error: value undeclared (first use in this function)
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: note: each undeclared identifier is reported only once for each function it appears in
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+[16/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[17/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[18/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[19/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[20/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[22/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[23/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[24/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+ninja: build stopped: subcommand failed.
+</failure>
+		</testcase>
+		<testcase classname="homework.unit.ring_buf" name="homework.unit.ring_buf.ring_buf_boundaries.pop_null_returns_einval" time="0.00">
+			<failure type="failure" message="Build failure">Loading Zephyr default modules (Zephyr base).
+-- Application: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+-- CMake version: 3.28.3
+-- Found Python3: /home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.10") found components: Interpreter 
+-- Cache files will be written to: /home/waceke-kc/.cache/zephyr
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/zephyr.dts
+-- Generated pickled edt: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/Kconfig
+Loaded configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/.config'
+Kconfig header saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.42") 
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+CMake Warning at /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/random/CMakeLists.txt:12 (message):
+  
+
+      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are
+      not truly random generators. This capability is not secure and it is
+      provided for testing purposes only. Use it carefully.
+
+
+-- Found gen_kobject_list: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (8.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    TC_NAME
+
+
+-- Build files have been written to: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+[1/104] Preparing syscall dependency handling
+
+[2/104] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr), build: v4.2.0
+[3/104] Generating misc/generated/syscalls_subdirs.trigger
+[4/104] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/104] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/104] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/104] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/104] Generating include/generated/zephyr/driver-validation.h
+[9/104] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[10/104] Generating include/generated/zephyr/offsets.h
+[11/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[12/104] Building C object CMakeFiles/app.dir/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/app/modules/ring_buf/src/ring_buf.c.obj
+[13/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[14/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[15/104] Building C object CMakeFiles/app.dir/src/test_ring_buf.c.obj
+FAILED: CMakeFiles/app.dir/src/test_ring_buf.c.obj 
+ccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -D__ZEPHYR__=1 -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/../../app/modules/ring_buf/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc/native/inf_clock -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/common/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/native/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/coverage -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c11 -MD -MT CMakeFiles/app.dir/src/test_ring_buf.c.obj -MF CMakeFiles/app.dir/src/test_ring_buf.c.obj.d -o CMakeFiles/app.dir/src/test_ring_buf.c.obj -c /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c
+In file included from /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest.h:42,
+                 from /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:12:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c: In function ring_buf_push_pop_test_fifo_order:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: error: value undeclared (first use in this function)
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: note: each undeclared identifier is reported only once for each function it appears in
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+[16/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[17/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[18/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[19/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[20/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[22/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[23/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[24/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+ninja: build stopped: subcommand failed.
+</failure>
+		</testcase>
+		<testcase classname="homework.unit.ring_buf" name="homework.unit.ring_buf.ring_buf_push_pop.push_full_returns_enospc" time="0.00">
+			<failure type="failure" message="Build failure">Loading Zephyr default modules (Zephyr base).
+-- Application: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+-- CMake version: 3.28.3
+-- Found Python3: /home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.10") found components: Interpreter 
+-- Cache files will be written to: /home/waceke-kc/.cache/zephyr
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/zephyr.dts
+-- Generated pickled edt: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/Kconfig
+Loaded configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/.config'
+Kconfig header saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.42") 
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+CMake Warning at /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/random/CMakeLists.txt:12 (message):
+  
+
+      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are
+      not truly random generators. This capability is not secure and it is
+      provided for testing purposes only. Use it carefully.
+
+
+-- Found gen_kobject_list: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (8.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    TC_NAME
+
+
+-- Build files have been written to: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+[1/104] Preparing syscall dependency handling
+
+[2/104] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr), build: v4.2.0
+[3/104] Generating misc/generated/syscalls_subdirs.trigger
+[4/104] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/104] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/104] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/104] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/104] Generating include/generated/zephyr/driver-validation.h
+[9/104] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[10/104] Generating include/generated/zephyr/offsets.h
+[11/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[12/104] Building C object CMakeFiles/app.dir/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/app/modules/ring_buf/src/ring_buf.c.obj
+[13/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[14/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[15/104] Building C object CMakeFiles/app.dir/src/test_ring_buf.c.obj
+FAILED: CMakeFiles/app.dir/src/test_ring_buf.c.obj 
+ccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -D__ZEPHYR__=1 -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/../../app/modules/ring_buf/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc/native/inf_clock -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/common/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/native/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/coverage -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c11 -MD -MT CMakeFiles/app.dir/src/test_ring_buf.c.obj -MF CMakeFiles/app.dir/src/test_ring_buf.c.obj.d -o CMakeFiles/app.dir/src/test_ring_buf.c.obj -c /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c
+In file included from /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest.h:42,
+                 from /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:12:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c: In function ring_buf_push_pop_test_fifo_order:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: error: value undeclared (first use in this function)
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: note: each undeclared identifier is reported only once for each function it appears in
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+[16/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[17/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[18/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[19/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[20/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[22/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[23/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[24/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+ninja: build stopped: subcommand failed.
+</failure>
+		</testcase>
+		<testcase classname="homework.unit.ring_buf" name="homework.unit.ring_buf.ring_buf_init.fresh_state" time="0.00">
+			<failure type="failure" message="Build failure">Loading Zephyr default modules (Zephyr base).
+-- Application: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf
+-- CMake version: 3.28.3
+-- Found Python3: /home/waceke-kc/Code/C/zephyr-course-workspace/.venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.10") found components: Interpreter 
+-- Cache files will be written to: /home/waceke-kc/.cache/zephyr
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/zephyr.dts
+-- Generated pickled edt: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/Kconfig
+Loaded configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/prj.conf'
+Merged configuration '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/.config'
+Kconfig header saved to '/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.42") 
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+CMake Warning at /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/random/CMakeLists.txt:12 (message):
+  
+
+      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are
+      not truly random generators. This capability is not secure and it is
+      provided for testing purposes only. Use it carefully.
+
+
+-- Found gen_kobject_list: /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (8.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    TC_NAME
+
+
+-- Build files have been written to: /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf
+[1/104] Preparing syscall dependency handling
+
+[2/104] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr), build: v4.2.0
+[3/104] Generating misc/generated/syscalls_subdirs.trigger
+[4/104] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/104] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/104] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/104] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/104] Generating include/generated/zephyr/driver-validation.h
+[9/104] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[10/104] Generating include/generated/zephyr/offsets.h
+[11/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[12/104] Building C object CMakeFiles/app.dir/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/app/modules/ring_buf/src/ring_buf.c.obj
+[13/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[14/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[15/104] Building C object CMakeFiles/app.dir/src/test_ring_buf.c.obj
+FAILED: CMakeFiles/app.dir/src/test_ring_buf.c.obj 
+ccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=9b1c875038da4fdee919405dc0029518 -D__ZEPHYR__=1 -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/../../app/modules/ring_buf/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/soc/native/inf_clock -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/boards/native/native_sim -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/common/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/scripts/native_simulator/native/src/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/include -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/coverage -I/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/twister-out/native_sim_native/host/homework.unit.ring_buf/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/waceke-kc/Code/C/zephyr-course-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c11 -MD -MT CMakeFiles/app.dir/src/test_ring_buf.c.obj -MF CMakeFiles/app.dir/src/test_ring_buf.c.obj.d -o CMakeFiles/app.dir/src/test_ring_buf.c.obj -c /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c
+In file included from /home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest.h:42,
+                 from /home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:12:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c: In function ring_buf_push_pop_test_fifo_order:
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: error: value undeclared (first use in this function)
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:31: note: each undeclared identifier is reported only once for each function it appears in
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |                               ^~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:180:35: note: in definition of macro _zassert_base
+  180 |                         z_zassert(cond, _msg ? ("(" default_msg ")") : (default_msg), __FILE__,    \
+      |                                   ^~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:194:9: note: in expansion of macro _zassert_va
+  194 |         _zassert_va(cond, default_msg, COND_CODE_1(__VA_OPT__(1), (__VA_ARGS__), (NULL)))
+      |         ^~~~~~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/deps/zephyr/subsys/testsuite/ztest/include/zephyr/ztest_assert.h:321:34: note: in expansion of macro zassert
+  321 | #define zassert_equal(a, b, ...) zassert((a) == (b), #a " not equal to " #b, ##__VA_ARGS__)
+      |                                  ^~~~~~~
+/home/waceke-kc/Code/C/zephyr-course-workspace/zephyr-course/tests/ring_buf/src/test_ring_buf.c:88:9: note: in expansion of macro zassert_equal
+   88 |         zassert_equal(rb_pop(&amp;value), 0, "First pop should succeed");
+      |         ^~~~~~~~~~~~~
+[16/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[17/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[18/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[19/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[20/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[22/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[23/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[24/104] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+ninja: build stopped: subcommand failed.
+</failure>
+		</testcase>
+	</testsuite>
+</testsuites>
