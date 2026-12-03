@@ -50,24 +50,45 @@ static int cmd_sensor_read(const struct shell *sh, size_t argc, char **argv)
 static void cmd_set_delay(const struct shell *sh, size_t argc, char **argv)
 {
     if (argc < 2) {
-        shell_print(sh, "Usage: set_delay <delay_ms>");
+        shell_error(sh, "Missing delay value.");
         return;
     }
 
-    uint32_t delay_ms = strtoul(argv[1], NULL, 10);
-    int ret = blink_led_set_delay(dev, delay_ms);
+    // Convert argument to integer
+    char *endptr;
+    unsigned long delay_ms = strtoul(argv[1], &endptr, 10);
+
+    // Check for invalid input
+    if (*argv[1] == '\0' || *endptr != '\0') {
+        shell_error(sh, "Invalid delay value. Please enter a number.");
+        return;
+    }
+
+    const uint32_t MIN_DELAY_MS = 100;
+    const uint32_t MAX_DELAY_MS = 5000;
+
+    // Check minimum and maximum values
+    if (delay_ms < MIN_DELAY_MS || delay_ms > MAX_DELAY_MS) {
+        shell_error(sh, "Delay must be between %u and %u ms",
+                    MIN_DELAY_MS, MAX_DELAY_MS);
+        return;
+    }
+    // Set the delay
+    int ret = blink_led_set_delay(dev, (uint32_t)delay_ms);
+
     if (ret < 0) {
-        shell_print(sh, "Failed to set blink delay");
+        shell_error(sh, "Failed to set blink delay (error %d)", ret);
         return;
     }
 
-    shell_print(sh, "Blink delay set to %u ms", delay_ms);
+    shell_print(sh, "Blink delay set to %lu ms", delay_ms);
+
 }
 SHELL_STATIC_SUBCMD_SET_CREATE(sub_sensor,
     SHELL_CMD(info, NULL, "Get sensor info", cmd_sensor_info),
     SHELL_CMD(fetch, NULL, "Fetch sensor sample", cmd_sensor_fetch),
     SHELL_CMD(read, NULL, "Read sensor value", cmd_sensor_read),
-    SHELL_CMD(set_delay, NULL, "Set blink delay in ms", cmd_set_delay),
+    SHELL_CMD_ARG(set_delay, NULL,"Set blink delay in ms",cmd_set_delay, 2, 0),
     SHELL_SUBCMD_SET_END
 );
 
