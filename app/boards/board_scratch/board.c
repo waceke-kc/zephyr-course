@@ -3,7 +3,7 @@
 
 static int board_init(void)
 {
-    printk("Board initialized\n");
+    printk("Board initialized.\n");
     return 0;
 }
 

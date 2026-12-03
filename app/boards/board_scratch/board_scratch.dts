@@ -13,6 +13,7 @@
        zephyr,sram = &sram0;
     };
 
+
     aliases {
 		led0 = &green_led_3;
     };
