@@ -3,4 +3,8 @@
         app-led = &green_led_3; 
     };
 
+    chosen {
+        zephyr,shell-uart = &usart2;
+    };
+
 };

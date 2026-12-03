@@ -1,5 +1,7 @@
-#include <zephyr/drivers/gpio.h>
 #include <zephyr/kernel.h>
+#include <zephyr/init.h>
+#include <zephyr/sys/printk.h>
+#include <zephyr/drivers/gpio.h>
 #include <zephyr/logging/log.h>
 
 // #define SLEEP_TIME_MS 1000

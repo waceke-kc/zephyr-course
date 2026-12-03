@@ -1,5 +1,6 @@
-#include <zephyr/init.h>
 #include <zephyr/kernel.h>
+#include <zephyr/init.h>
+#include <zephyr/sys/printk.h>
 
 static int board_init(void)
 {
@@ -8,4 +9,4 @@ static int board_init(void)
 }
 
 /* Register the initialization function */
-SYS_INIT(board_init, APPLICATION, CONFIG_KERNEL_INIT_PRIORITY_DEFAULT);
+SYS_INIT(board_init, APPLICATION, 0);
